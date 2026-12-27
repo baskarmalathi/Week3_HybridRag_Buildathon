@@ -1,0 +1,4277 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "Scheme",
+      "name": "State Level Schemes",
+      "source_chunks": [
+        1,
+        2
+      ],
+      "id": [
+        "Scheme",
+        "State Level Schemes"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Central Schemes",
+      "source_chunks": [
+        1
+      ],
+      "id": [
+        "Scheme",
+        "Central Schemes"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Tamil Nadu",
+      "source_chunks": [
+        3,
+        7,
+        11,
+        13
+      ],
+      "id": [
+        "State",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Agriculture Schemes",
+      "source_chunks": [
+        3
+      ],
+      "id": [
+        "Scheme",
+        "Agriculture Schemes"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Assistance To The Farmers For Quality Seed Production",
+      "source_chunks": [
+        4
+      ],
+      "id": [
+        "Scheme",
+        "Assistance To The Farmers For Quality Seed Production"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Seed Multiplication Scheme Of Paddy",
+      "source_chunks": [
+        4
+      ],
+      "id": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Department Of Agriculture",
+      "source_chunks": [
+        4
+      ],
+      "id": [
+        "Organization",
+        "Department Of Agriculture"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Agricultural Officer At The Village Level",
+      "source_chunks": [
+        4,
+        5,
+        7
+      ],
+      "id": [
+        "Official",
+        "Assistant Agricultural Officer At The Village Level"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level",
+      "source_chunks": [
+        4,
+        5
+      ],
+      "id": [
+        "Official",
+        "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Director Of Agriculture At The Block Level",
+      "source_chunks": [
+        4,
+        5,
+        7
+      ],
+      "id": [
+        "Official",
+        "Assistant Director Of Agriculture At The Block Level"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Joint Director Of Agriculture At The District Level",
+      "source_chunks": [
+        4,
+        5,
+        7
+      ],
+      "id": [
+        "Official",
+        "Joint Director Of Agriculture At The District Level"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Farm Women Groups",
+      "source_chunks": [
+        4
+      ],
+      "id": [
+        "Farmer",
+        "Farm Women Groups"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Farmers Interest Groups",
+      "source_chunks": [
+        4
+      ],
+      "id": [
+        "Farmer",
+        "Farmers Interest Groups"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Assistance To Farmers For Increasing The Crop Productivity Macro Management Mode Schemes",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Scheme",
+        "Assistance To Farmers For Increasing The Crop Productivity Macro Management Mode Schemes"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Cereals Development Programme - Paddy",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Scheme",
+        "Cereals Development Programme - Paddy"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Quality Seed Distribution Through Seed Village Concept",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Benefit",
+        "Quality Seed Distribution Through Seed Village Concept"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Demonstrations On System Of Rice Intensification",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Benefit",
+        "Demonstrations On System Of Rice Intensification"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Integrated Pest Management Demonstration Cum Training",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Benefit",
+        "Integrated Pest Management Demonstration Cum Training"
+      ]
+    },
+    {
+      "label": "Eligibility",
+      "name": "Small/Marginal Women Farmers",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Eligibility",
+        "Small/Marginal Women Farmers"
+      ]
+    },
+    {
+      "label": "Eligibility",
+      "name": "Sc/St",
+      "source_chunks": [
+        5
+      ],
+      "id": [
+        "Eligibility",
+        "Sc/St"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)",
+      "source_chunks": [
+        6
+      ],
+      "id": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Water Users’ Association",
+      "source_chunks": [
+        6
+      ],
+      "id": [
+        "Organization",
+        "Water Users’ Association"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Agricultural Officer",
+      "source_chunks": [
+        6,
+        8
+      ],
+      "id": [
+        "Official",
+        "Assistant Agricultural Officer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Seed Officer",
+      "source_chunks": [
+        6,
+        7,
+        8
+      ],
+      "id": [
+        "Official",
+        "Assistant Seed Officer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Deputy Agricultural Officer",
+      "source_chunks": [
+        6,
+        7,
+        8
+      ],
+      "id": [
+        "Official",
+        "Deputy Agricultural Officer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Agricultural Officer",
+      "source_chunks": [
+        6,
+        8
+      ],
+      "id": [
+        "Official",
+        "Agricultural Officer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Director Of Agriculture",
+      "source_chunks": [
+        6,
+        8
+      ],
+      "id": [
+        "Official",
+        "Assistant Director Of Agriculture"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Joint Director Of Agriculture",
+      "source_chunks": [
+        6,
+        8
+      ],
+      "id": [
+        "Official",
+        "Joint Director Of Agriculture"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Farmers",
+      "source_chunks": [
+        6,
+        7,
+        12,
+        15,
+        16,
+        17,
+        23,
+        24,
+        29,
+        30,
+        31,
+        33
+      ],
+      "id": [
+        "Farmer",
+        "Farmers"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Seed Village Scheme",
+      "source_chunks": [
+        7
+      ],
+      "id": [
+        "Scheme",
+        "Seed Village Scheme"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Agricultural Officer At The Block Level",
+      "source_chunks": [
+        7
+      ],
+      "id": [
+        "Official",
+        "Agricultural Officer At The Block Level"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "National Food Security Mission Rice",
+      "source_chunks": [
+        8
+      ],
+      "id": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Nagapattinam",
+      "source_chunks": [
+        8
+      ],
+      "id": [
+        "State",
+        "Nagapattinam"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Pudukkottai",
+      "source_chunks": [
+        8
+      ],
+      "id": [
+        "State",
+        "Pudukkottai"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Ramnad",
+      "source_chunks": [
+        8
+      ],
+      "id": [
+        "State",
+        "Ramnad"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Sivaganga",
+      "source_chunks": [
+        8
+      ],
+      "id": [
+        "State",
+        "Sivaganga"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Tiruvarur",
+      "source_chunks": [
+        8
+      ],
+      "id": [
+        "State",
+        "Tiruvarur"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Agricultural Mechanisation Programme",
+      "source_chunks": [
+        9
+      ],
+      "id": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "All Districts (Except Chennai)",
+      "source_chunks": [
+        9,
+        14
+      ],
+      "id": [
+        "State",
+        "All Districts (Except Chennai)"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Subsidy Assistance For Agricultural Machinery",
+      "source_chunks": [
+        9
+      ],
+      "id": [
+        "Benefit",
+        "Subsidy Assistance For Agricultural Machinery"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Executive Engineer, Aed",
+      "source_chunks": [
+        9
+      ],
+      "id": [
+        "Official",
+        "Assistant Executive Engineer, Aed"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Executive Engineer, Aed",
+      "source_chunks": [
+        9
+      ],
+      "id": [
+        "Official",
+        "Executive Engineer, Aed"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Superintending Engineer, Aed",
+      "source_chunks": [
+        9
+      ],
+      "id": [
+        "Official",
+        "Superintending Engineer, Aed"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Chief Engineer, Agricultural Engineering Department",
+      "source_chunks": [
+        9,
+        14
+      ],
+      "id": [
+        "Official",
+        "Chief Engineer, Agricultural Engineering Department"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Nandanam, Chennai-35",
+      "source_chunks": [
+        9
+      ],
+      "id": [
+        "Department",
+        "Nandanam, Chennai-35"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Land Development Scheme Area Of Operation",
+      "source_chunks": [
+        10
+      ],
+      "id": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "All Districts",
+      "source_chunks": [
+        10
+      ],
+      "id": [
+        "State",
+        "All Districts"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Agricultural Engineering Department",
+      "source_chunks": [
+        10
+      ],
+      "id": [
+        "Department",
+        "Agricultural Engineering Department"
+      ]
+    },
+    {
+      "label": "Eligibility",
+      "name": "Farmers Of All Categories",
+      "source_chunks": [
+        10
+      ],
+      "id": [
+        "Eligibility",
+        "Farmers Of All Categories"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Assistant Executive Engineer",
+      "source_chunks": [
+        10,
+        13,
+        14
+      ],
+      "id": [
+        "Official",
+        "Assistant Executive Engineer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Executive Engineer",
+      "source_chunks": [
+        10,
+        13,
+        14
+      ],
+      "id": [
+        "Official",
+        "Executive Engineer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Superintending Engineer",
+      "source_chunks": [
+        10,
+        13,
+        14
+      ],
+      "id": [
+        "Official",
+        "Superintending Engineer"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "Chief Engineer",
+      "source_chunks": [
+        10,
+        13
+      ],
+      "id": [
+        "Official",
+        "Chief Engineer"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Nandanam, Chennai-35",
+      "source_chunks": [
+        10
+      ],
+      "id": [
+        "State",
+        "Nandanam, Chennai-35"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Tractor",
+      "source_chunks": [
+        11
+      ],
+      "id": [
+        "Crop",
+        "Tractor"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Bulldozer",
+      "source_chunks": [
+        11
+      ],
+      "id": [
+        "Crop",
+        "Bulldozer"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Tractor Mounted Combine Harvester",
+      "source_chunks": [
+        11
+      ],
+      "id": [
+        "Crop",
+        "Tractor Mounted Combine Harvester"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Class Crop Tiger Combine Harvesters Rubber Track Type",
+      "source_chunks": [
+        11
+      ],
+      "id": [
+        "Crop",
+        "Class Crop Tiger Combine Harvesters Rubber Track Type"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "National Agriculture Development Programme (Nadp)",
+      "source_chunks": [
+        12
+      ],
+      "id": [
+        "Scheme",
+        "National Agriculture Development Programme (Nadp)"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Agricultural Mechanisation",
+      "source_chunks": [
+        12
+      ],
+      "id": [
+        "Benefit",
+        "Agricultural Mechanisation"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Dry Land Development",
+      "source_chunks": [
+        12
+      ],
+      "id": [
+        "Benefit",
+        "Dry Land Development"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Establishment Of Land Resources Inventory And Gis Data Base",
+      "source_chunks": [
+        12
+      ],
+      "id": [
+        "Benefit",
+        "Establishment Of Land Resources Inventory And Gis Data Base"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Newly Developed Agricultural Implements",
+      "source_chunks": [
+        12
+      ],
+      "id": [
+        "Crop",
+        "Newly Developed Agricultural Implements"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Conventional Machinery / Implements",
+      "source_chunks": [
+        12
+      ],
+      "id": [
+        "Crop",
+        "Conventional Machinery / Implements"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Nabard Assisted Rain Water Harvesting Programme",
+      "source_chunks": [
+        13
+      ],
+      "id": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Agricultural Engineering Department",
+      "source_chunks": [
+        13
+      ],
+      "id": [
+        "Organization",
+        "Agricultural Engineering Department"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Village Development Association",
+      "source_chunks": [
+        13
+      ],
+      "id": [
+        "Organization",
+        "Village Development Association"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Watershed Association",
+      "source_chunks": [
+        13
+      ],
+      "id": [
+        "Organization",
+        "Watershed Association"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Replacement Of Old Pumpsets With New Pumpsets",
+      "source_chunks": [
+        14
+      ],
+      "id": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Sc/St Farmers",
+      "source_chunks": [
+        14
+      ],
+      "id": [
+        "Farmer",
+        "Sc/St Farmers"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Other Farmers",
+      "source_chunks": [
+        14
+      ],
+      "id": [
+        "Farmer",
+        "Other Farmers"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Women Self Help Groups",
+      "source_chunks": [
+        14
+      ],
+      "id": [
+        "Organization",
+        "Women Self Help Groups"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Tanwabe / Shg Women Groups",
+      "source_chunks": [
+        14
+      ],
+      "id": [
+        "Organization",
+        "Tanwabe / Shg Women Groups"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Crop Insurance Scheme",
+      "source_chunks": [
+        15
+      ],
+      "id": [
+        "Scheme",
+        "Crop Insurance Scheme"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "State Government",
+      "source_chunks": [
+        15,
+        16
+      ],
+      "id": [
+        "Organization",
+        "State Government"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Agriculture Department",
+      "source_chunks": [
+        15,
+        16,
+        18
+      ],
+      "id": [
+        "Department",
+        "Agriculture Department"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Small And Marginal Farmers",
+      "source_chunks": [
+        15
+      ],
+      "id": [
+        "Farmer",
+        "Small And Marginal Farmers"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Kerala",
+      "source_chunks": [
+        15,
+        17,
+        18
+      ],
+      "id": [
+        "State",
+        "Kerala"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "National Agricultural Insurance Scheme (Nais)",
+      "source_chunks": [
+        16,
+        23,
+        33
+      ],
+      "id": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Central Government",
+      "source_chunks": [
+        16,
+        19,
+        30
+      ],
+      "id": [
+        "Organization",
+        "Central Government"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Agricultural Insurance Corporation",
+      "source_chunks": [
+        16
+      ],
+      "id": [
+        "Organization",
+        "Agricultural Insurance Corporation"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Local Self Government Institutions",
+      "source_chunks": [
+        16
+      ],
+      "id": [
+        "Department",
+        "Local Self Government Institutions"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Coconut Crop Insurance Scheme",
+      "source_chunks": [
+        16
+      ],
+      "id": [
+        "Scheme",
+        "Coconut Crop Insurance Scheme"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Schemes For Integrated Pest Management System",
+      "source_chunks": [
+        17
+      ],
+      "id": [
+        "Scheme",
+        "Schemes For Integrated Pest Management System"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Department Of Agriculture",
+      "source_chunks": [
+        17,
+        19
+      ],
+      "id": [
+        "Department",
+        "Department Of Agriculture"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Sustainable Development Of Rice Based Farming System",
+      "source_chunks": [
+        18
+      ],
+      "id": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Kudumbasree",
+      "source_chunks": [
+        18
+      ],
+      "id": [
+        "Organization",
+        "Kudumbasree"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Local Self Government Institutions",
+      "source_chunks": [
+        18,
+        23
+      ],
+      "id": [
+        "Organization",
+        "Local Self Government Institutions"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Individual",
+      "source_chunks": [
+        18,
+        19,
+        30
+      ],
+      "id": [
+        "Farmer",
+        "Individual"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Family",
+      "source_chunks": [
+        18,
+        19,
+        30
+      ],
+      "id": [
+        "Farmer",
+        "Family"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Community",
+      "source_chunks": [
+        18,
+        19,
+        30
+      ],
+      "id": [
+        "Farmer",
+        "Community"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Women",
+      "source_chunks": [
+        18,
+        19,
+        30
+      ],
+      "id": [
+        "Farmer",
+        "Women"
+      ]
+    },
+    {
+      "label": "Farmer",
+      "name": "Children",
+      "source_chunks": [
+        18
+      ],
+      "id": [
+        "Farmer",
+        "Children"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Rashtriya Krishi Vikas Yojana (Rkvy)",
+      "source_chunks": [
+        19,
+        20,
+        22
+      ],
+      "id": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Government Of Kerala",
+      "source_chunks": [
+        19
+      ],
+      "id": [
+        "Organization",
+        "Government Of Kerala"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Agriculture Department And Local Self Governments",
+      "source_chunks": [
+        19
+      ],
+      "id": [
+        "Department",
+        "Agriculture Department And Local Self Governments"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Marco Management Rice Development Schemes",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Seed Production Programmes",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Seed Production Programmes"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Land And Other Infrastructure Development",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Land And Other Infrastructure Development"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Assistance For Purchase Of Hyv Seed",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Assistance For Purchase Of Hyv Seed"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Assistance For Soil Ameliorants",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Assistance For Soil Ameliorants"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Plant Protection In Rice",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Plant Protection In Rice"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Promotion Of Inm In Rice",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Promotion Of Inm In Rice"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Assistance For Seedicides",
+      "source_chunks": [
+        20
+      ],
+      "id": [
+        "Scheme",
+        "Assistance For Seedicides"
+      ]
+    },
+    {
+      "label": "State",
+      "name": "Karnataka",
+      "source_chunks": [
+        21,
+        24,
+        25,
+        26,
+        27
+      ],
+      "id": [
+        "State",
+        "Karnataka"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Scheme",
+      "source_chunks": [
+        21
+      ],
+      "id": [
+        "Scheme",
+        "Scheme"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Ministry Of Agriculture",
+      "source_chunks": [
+        22,
+        31
+      ],
+      "id": [
+        "Department",
+        "Ministry Of Agriculture"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "State Agriculture Departments",
+      "source_chunks": [
+        22
+      ],
+      "id": [
+        "Department",
+        "State Agriculture Departments"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Department Of Agriculture And Cooperation",
+      "source_chunks": [
+        23
+      ],
+      "id": [
+        "Department",
+        "Department Of Agriculture And Cooperation"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Minikit Programme For Rice",
+      "source_chunks": [
+        24,
+        31
+      ],
+      "id": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "State Departments Of Agriculture",
+      "source_chunks": [
+        24
+      ],
+      "id": [
+        "Department",
+        "State Departments Of Agriculture"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Promotion Of Integrated Pest Management",
+      "source_chunks": [
+        25
+      ],
+      "id": [
+        "Scheme",
+        "Promotion Of Integrated Pest Management"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "The Plant Protection Adviser",
+      "source_chunks": [
+        25
+      ],
+      "id": [
+        "Official",
+        "The Plant Protection Adviser"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Directorate Of Plant Protection, Quarantine & Storage, Govt. Of The India",
+      "source_chunks": [
+        25
+      ],
+      "id": [
+        "Organization",
+        "Directorate Of Plant Protection, Quarantine & Storage, Govt. Of The India"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Gramin Bhandaran Yojna",
+      "source_chunks": [
+        26
+      ],
+      "id": [
+        "Scheme",
+        "Gramin Bhandaran Yojna"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Pledge Loan Scheme",
+      "source_chunks": [
+        27
+      ],
+      "id": [
+        "Scheme",
+        "Pledge Loan Scheme"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Croploan",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Scheme",
+        "Croploan"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Produce Marketing Loan",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Scheme",
+        "Produce Marketing Loan"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Kisan Credit Card Scheme (Kccs)",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Scheme",
+        "Kisan Credit Card Scheme (Kccs)"
+      ]
+    },
+    {
+      "label": "Eligibility",
+      "name": "All Categories Of Farmers",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Eligibility",
+        "All Categories Of Farmers"
+      ]
+    },
+    {
+      "label": "Eligibility",
+      "name": "All Agriculture Clients Having Good Track Record For The Last Two Years",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Eligibility",
+        "All Agriculture Clients Having Good Track Record For The Last Two Years"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "To Meet Cultivation Expenses For Various Crops As Short-Term Loan",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Benefit",
+        "To Meet Cultivation Expenses For Various Crops As Short-Term Loan"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "This Loan Is Given To Help Farmers To Store Produce On Their Own To Avoid Distress Sale",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Benefit",
+        "This Loan Is Given To Help Farmers To Store Produce On Their Own To Avoid Distress Sale"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "This Card Provides Running Account Facilities To Farmers To Meet Their Production Credit And Contingency Needs",
+      "source_chunks": [
+        28
+      ],
+      "id": [
+        "Benefit",
+        "This Card Provides Running Account Facilities To Farmers To Meet Their Production Credit And Contingency Needs"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Agricultural Term Loan",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Banks",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Organization",
+        "Banks"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Crop Production",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Benefit",
+        "Crop Production"
+      ]
+    },
+    {
+      "label": "Benefit",
+      "name": "Income Generation",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Benefit",
+        "Income Generation"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Land Development",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Land Development"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Minor Irrigation",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Minor Irrigation"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Farm Mechanization",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Farm Mechanization"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Plantation",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Plantation"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Horticulture",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Horticulture"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Dairying",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Dairying"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Poultry",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Poultry"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Sericulture",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Sericulture"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Dry Land Development",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Dry Land Development"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Waste Land Development",
+      "source_chunks": [
+        29
+      ],
+      "id": [
+        "Crop",
+        "Waste Land Development"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Integrated Cereal Development Programme (Icdp)-Rice",
+      "source_chunks": [
+        30
+      ],
+      "id": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ]
+    },
+    {
+      "label": "Official",
+      "name": "District Agriculture Officer",
+      "source_chunks": [
+        30
+      ],
+      "id": [
+        "Official",
+        "District Agriculture Officer"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "Government Of India",
+      "source_chunks": [
+        31
+      ],
+      "id": [
+        "Organization",
+        "Government Of India"
+      ]
+    },
+    {
+      "label": "Department",
+      "name": "Department Of Agriculture & Cooperation",
+      "source_chunks": [
+        31
+      ],
+      "id": [
+        "Department",
+        "Department Of Agriculture & Cooperation"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "State Departments Of Agriculture",
+      "source_chunks": [
+        31
+      ],
+      "id": [
+        "Organization",
+        "State Departments Of Agriculture"
+      ]
+    },
+    {
+      "label": "Scheme",
+      "name": "Minimum Support Price Scheme",
+      "source_chunks": [
+        32
+      ],
+      "id": [
+        "Scheme",
+        "Minimum Support Price Scheme"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Paddy",
+      "source_chunks": [
+        32
+      ],
+      "id": [
+        "Crop",
+        "Paddy"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Common",
+      "source_chunks": [
+        32
+      ],
+      "id": [
+        "Crop",
+        "Common"
+      ]
+    },
+    {
+      "label": "Crop",
+      "name": "Grade 'A'",
+      "source_chunks": [
+        32
+      ],
+      "id": [
+        "Crop",
+        "Grade 'A'"
+      ]
+    },
+    {
+      "id": [
+        "Benefit",
+        "1000"
+      ]
+    },
+    {
+      "id": [
+        "Benefit",
+        "1030"
+      ]
+    },
+    {
+      "label": "Organization",
+      "name": "General Insurance Corporation Of India (Gic)",
+      "source_chunks": [
+        33
+      ],
+      "id": [
+        "Organization",
+        "General Insurance Corporation Of India (Gic)"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 3,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "target": [
+        "Scheme",
+        "Agriculture Schemes"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 11,
+      "section": "Schemes > Tamil Nadu > Details of hire charges of Land Development Machinery",
+      "source": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "target": [
+        "Crop",
+        "Tractor"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 11,
+      "section": "Schemes > Tamil Nadu > Details of hire charges of Land Development Machinery",
+      "source": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "target": [
+        "Crop",
+        "Bulldozer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 11,
+      "section": "Schemes > Tamil Nadu > Details of hire charges of Land Development Machinery",
+      "source": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "target": [
+        "Crop",
+        "Tractor Mounted Combine Harvester"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 11,
+      "section": "Schemes > Tamil Nadu > Details of hire charges of Land Development Machinery",
+      "source": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "target": [
+        "Crop",
+        "Class Crop Tiger Combine Harvesters Rubber Track Type"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Assistance To The Farmers For Quality Seed Production"
+      ],
+      "target": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Organization",
+        "Department Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Official",
+        "Assistant Agricultural Officer At The Village Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Official",
+        "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Official",
+        "Assistant Director Of Agriculture At The Block Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Official",
+        "Joint Director Of Agriculture At The District Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Farmer",
+        "Farm Women Groups"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 4,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Multiplication Scheme Of Paddy"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers Interest Groups"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Assistance To Farmers For Increasing The Crop Productivity Macro Management Mode Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Cereals Development Programme - Paddy"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Cereals Development Programme - Paddy"
+      ],
+      "target": [
+        "Benefit",
+        "Quality Seed Distribution Through Seed Village Concept"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Cereals Development Programme - Paddy"
+      ],
+      "target": [
+        "Benefit",
+        "Demonstrations On System Of Rice Intensification"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Cereals Development Programme - Paddy"
+      ],
+      "target": [
+        "Benefit",
+        "Integrated Pest Management Demonstration Cum Training"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Benefit",
+        "Quality Seed Distribution Through Seed Village Concept"
+      ],
+      "target": [
+        "Eligibility",
+        "Small/Marginal Women Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Benefit",
+        "Quality Seed Distribution Through Seed Village Concept"
+      ],
+      "target": [
+        "Eligibility",
+        "Sc/St"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Benefit",
+        "Quality Seed Distribution Through Seed Village Concept"
+      ],
+      "target": [
+        "Official",
+        "Assistant Agricultural Officer At The Village Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Benefit",
+        "Demonstrations On System Of Rice Intensification"
+      ],
+      "target": [
+        "Official",
+        "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Benefit",
+        "Integrated Pest Management Demonstration Cum Training"
+      ],
+      "target": [
+        "Official",
+        "Assistant Director Of Agriculture At The Block Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 5,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Benefit",
+        "Integrated Pest Management Demonstration Cum Training"
+      ],
+      "target": [
+        "Official",
+        "Joint Director Of Agriculture At The District Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Official",
+        "Assistant Agricultural Officer"
+      ],
+      "target": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Official",
+        "Assistant Seed Officer"
+      ],
+      "target": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Official",
+        "Deputy Agricultural Officer"
+      ],
+      "target": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Official",
+        "Agricultural Officer"
+      ],
+      "target": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Official",
+        "Assistant Director Of Agriculture"
+      ],
+      "target": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Official",
+        "Joint Director Of Agriculture"
+      ],
+      "target": [
+        "Scheme",
+        "Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 6,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Farmer",
+        "Farmers"
+      ],
+      "target": [
+        "Organization",
+        "Water Users’ Association"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Official",
+        "Assistant Agricultural Officer At The Village Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Official",
+        "Assistant Seed Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Official",
+        "Deputy Agricultural Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Official",
+        "Agricultural Officer At The Block Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Official",
+        "Assistant Director Of Agriculture At The Block Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 7,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "Seed Village Scheme"
+      ],
+      "target": [
+        "Official",
+        "Joint Director Of Agriculture At The District Level"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "State",
+        "Nagapattinam"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "State",
+        "Pudukkottai"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "State",
+        "Ramnad"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "State",
+        "Sivaganga"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "State",
+        "Tiruvarur"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "Official",
+        "Assistant Agricultural Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "Official",
+        "Assistant Seed Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "Official",
+        "Deputy Agricultural Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "Official",
+        "Agricultural Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "Official",
+        "Assistant Director Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 8,
+      "section": "Schemes > Tamil Nadu > I. Agriculture Schemes",
+      "source": [
+        "Scheme",
+        "National Food Security Mission Rice"
+      ],
+      "target": [
+        "Official",
+        "Joint Director Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ],
+      "target": [
+        "State",
+        "All Districts (Except Chennai)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ],
+      "target": [
+        "Benefit",
+        "Subsidy Assistance For Agricultural Machinery"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ],
+      "target": [
+        "Official",
+        "Assistant Executive Engineer, Aed"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ],
+      "target": [
+        "Official",
+        "Executive Engineer, Aed"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ],
+      "target": [
+        "Official",
+        "Superintending Engineer, Aed"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Scheme",
+        "Agricultural Mechanisation Programme"
+      ],
+      "target": [
+        "Official",
+        "Chief Engineer, Agricultural Engineering Department"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 9,
+      "section": "Schemes > Tamil Nadu > 1. Agricultural Mechanisation Programme",
+      "source": [
+        "Official",
+        "Chief Engineer, Agricultural Engineering Department"
+      ],
+      "target": [
+        "Department",
+        "Nandanam, Chennai-35"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "State",
+        "All Districts"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "Department",
+        "Agricultural Engineering Department"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "Eligibility",
+        "Farmers Of All Categories"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "Official",
+        "Assistant Executive Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "Official",
+        "Executive Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "Official",
+        "Superintending Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Scheme",
+        "Land Development Scheme Area Of Operation"
+      ],
+      "target": [
+        "Official",
+        "Chief Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 10,
+      "section": "Schemes > Tamil Nadu > 2. Land Development Scheme Area of operation",
+      "source": [
+        "Department",
+        "Agricultural Engineering Department"
+      ],
+      "target": [
+        "Eligibility",
+        "Farmers Of All Categories"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Scheme",
+        "National Agriculture Development Programme (Nadp)"
+      ],
+      "target": [
+        "Benefit",
+        "Agricultural Mechanisation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Scheme",
+        "National Agriculture Development Programme (Nadp)"
+      ],
+      "target": [
+        "Benefit",
+        "Dry Land Development"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Scheme",
+        "National Agriculture Development Programme (Nadp)"
+      ],
+      "target": [
+        "Benefit",
+        "Establishment Of Land Resources Inventory And Gis Data Base"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Benefit",
+        "Agricultural Mechanisation"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Benefit",
+        "Dry Land Development"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Benefit",
+        "Establishment Of Land Resources Inventory And Gis Data Base"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Crop",
+        "Newly Developed Agricultural Implements"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 12,
+      "section": "Schemes > Tamil Nadu > 3. National Agriculture Development Programme (NADP)",
+      "source": [
+        "Crop",
+        "Conventional Machinery / Implements"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "target": [
+        "State",
+        "Tamil Nadu"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "target": [
+        "Official",
+        "Assistant Executive Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "target": [
+        "Official",
+        "Executive Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "target": [
+        "Official",
+        "Superintending Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "target": [
+        "Official",
+        "Chief Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Organization",
+        "Village Development Association"
+      ],
+      "target": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 13,
+      "section": "Schemes > Tamil Nadu > NABARD assisted Rain Water Harvesting Programme",
+      "source": [
+        "Organization",
+        "Watershed Association"
+      ],
+      "target": [
+        "Scheme",
+        "Nabard Assisted Rain Water Harvesting Programme"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "State",
+        "All Districts (Except Chennai)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "Farmer",
+        "Sc/St Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "Farmer",
+        "Other Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "Official",
+        "Assistant Executive Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "Official",
+        "Executive Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "Official",
+        "Superintending Engineer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "target": [
+        "Official",
+        "Chief Engineer, Agricultural Engineering Department"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Organization",
+        "Women Self Help Groups"
+      ],
+      "target": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 14,
+      "section": "Schemes > Tamil Nadu > Replacement of old Pumpsets with new Pumpsets.",
+      "source": [
+        "Organization",
+        "Tanwabe / Shg Women Groups"
+      ],
+      "target": [
+        "Scheme",
+        "Replacement Of Old Pumpsets With New Pumpsets"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 15,
+      "section": "Schemes > Kerala > 1. Crop Insurance Scheme: Kerala",
+      "source": [
+        "Scheme",
+        "Crop Insurance Scheme"
+      ],
+      "target": [
+        "Organization",
+        "State Government"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 15,
+      "section": "Schemes > Kerala > 1. Crop Insurance Scheme: Kerala",
+      "source": [
+        "Scheme",
+        "Crop Insurance Scheme"
+      ],
+      "target": [
+        "Department",
+        "Agriculture Department"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 15,
+      "section": "Schemes > Kerala > 1. Crop Insurance Scheme: Kerala",
+      "source": [
+        "Scheme",
+        "Crop Insurance Scheme"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 15,
+      "section": "Schemes > Kerala > 1. Crop Insurance Scheme: Kerala",
+      "source": [
+        "Scheme",
+        "Crop Insurance Scheme"
+      ],
+      "target": [
+        "Farmer",
+        "Small And Marginal Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 15,
+      "section": "Schemes > Kerala > 1. Crop Insurance Scheme: Kerala",
+      "source": [
+        "Scheme",
+        "Crop Insurance Scheme"
+      ],
+      "target": [
+        "State",
+        "Kerala"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Organization",
+        "Central Government"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Organization",
+        "State Government"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Organization",
+        "Agricultural Insurance Corporation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 23,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 1
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 33,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 2
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 33,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 3
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Scheme",
+        "Coconut Crop Insurance Scheme"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Department",
+        "Agriculture Department"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 16,
+      "section": "Schemes > Kerala > 2. National Agricultural Insurance Scheme (NAIS): Kerala",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Department",
+        "Local Self Government Institutions"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 23,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Department",
+        "Department Of Agriculture And Cooperation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 23,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Organization",
+        "Local Self Government Institutions"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 33,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Scheme",
+        "National Agricultural Insurance Scheme (Nais)"
+      ],
+      "target": [
+        "Organization",
+        "General Insurance Corporation Of India (Gic)"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 17,
+      "section": "Schemes > Kerala > 3. Schemes for Integrated Pest Management System: Kerala",
+      "source": [
+        "Scheme",
+        "Schemes For Integrated Pest Management System"
+      ],
+      "target": [
+        "State",
+        "Kerala"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 17,
+      "section": "Schemes > Kerala > 3. Schemes for Integrated Pest Management System: Kerala",
+      "source": [
+        "Scheme",
+        "Schemes For Integrated Pest Management System"
+      ],
+      "target": [
+        "Department",
+        "Department Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 17,
+      "section": "Schemes > Kerala > 3. Schemes for Integrated Pest Management System: Kerala",
+      "source": [
+        "Scheme",
+        "Schemes For Integrated Pest Management System"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Department",
+        "Department Of Agriculture"
+      ],
+      "target": [
+        "Department",
+        "Agriculture Department And Local Self Governments"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "State",
+        "Kerala"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Organization",
+        "Kudumbasree"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Department",
+        "Agriculture Department"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Organization",
+        "Local Self Government Institutions"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Farmer",
+        "Individual"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Farmer",
+        "Family"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Farmer",
+        "Community"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Farmer",
+        "Women"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 18,
+      "section": "Schemes > Kerala > 4. Sustainable Development of Rice Based Farming System: Kerala",
+      "source": [
+        "Scheme",
+        "Sustainable Development Of Rice Based Farming System"
+      ],
+      "target": [
+        "Farmer",
+        "Children"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Organization",
+        "Central Government"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Organization",
+        "Government Of Kerala"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Department",
+        "Department Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Farmer",
+        "Individual"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Farmer",
+        "Family"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Farmer",
+        "Community"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 19,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Farmer",
+        "Women"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 22,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Department",
+        "Ministry Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 22,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Rashtriya Krishi Vikas Yojana (Rkvy)"
+      ],
+      "target": [
+        "Department",
+        "State Agriculture Departments"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Seed Production Programmes"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Land And Other Infrastructure Development"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Assistance For Purchase Of Hyv Seed"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Assistance For Soil Ameliorants"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Plant Protection In Rice"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Promotion Of Inm In Rice"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 20,
+      "section": "Schemes > Kerala > 5. Rashtriya Krishi Vikas Yojana (RKVY): Kerala",
+      "source": [
+        "Scheme",
+        "Marco Management Rice Development Schemes"
+      ],
+      "target": [
+        "Scheme",
+        "Assistance For Seedicides"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 21,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "State",
+        "Karnataka"
+      ],
+      "target": [
+        "Scheme",
+        "Scheme"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 24,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 31,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 1
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 24,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Department",
+        "State Departments Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 24,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "State",
+        "Karnataka"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 31,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Department",
+        "Ministry Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_SUBSIDY",
+      "source_chunk": 31,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Organization",
+        "Government Of India"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 31,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Department",
+        "Department Of Agriculture & Cooperation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 31,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Minikit Programme For Rice"
+      ],
+      "target": [
+        "Organization",
+        "State Departments Of Agriculture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 25,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Promotion Of Integrated Pest Management"
+      ],
+      "target": [
+        "State",
+        "Karnataka"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 25,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Promotion Of Integrated Pest Management"
+      ],
+      "target": [
+        "Official",
+        "The Plant Protection Adviser"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 25,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Official",
+        "The Plant Protection Adviser"
+      ],
+      "target": [
+        "Organization",
+        "Directorate Of Plant Protection, Quarantine & Storage, Govt. Of The India"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "AVAILABLE_IN",
+      "source_chunk": 26,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Gramin Bhandaran Yojna"
+      ],
+      "target": [
+        "State",
+        "Karnataka"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 27,
+      "section": "Schemes > Karnataka",
+      "source": [
+        "Scheme",
+        "Pledge Loan Scheme"
+      ],
+      "target": [
+        "State",
+        "Karnataka"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 28,
+      "section": "Schemes > Central Schemes > Short term and medium term loans",
+      "source": [
+        "Scheme",
+        "Croploan"
+      ],
+      "target": [
+        "Eligibility",
+        "All Categories Of Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 28,
+      "section": "Schemes > Central Schemes > Short term and medium term loans",
+      "source": [
+        "Scheme",
+        "Croploan"
+      ],
+      "target": [
+        "Benefit",
+        "To Meet Cultivation Expenses For Various Crops As Short-Term Loan"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 28,
+      "section": "Schemes > Central Schemes > Short term and medium term loans",
+      "source": [
+        "Scheme",
+        "Produce Marketing Loan"
+      ],
+      "target": [
+        "Eligibility",
+        "All Categories Of Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 28,
+      "section": "Schemes > Central Schemes > Short term and medium term loans",
+      "source": [
+        "Scheme",
+        "Produce Marketing Loan"
+      ],
+      "target": [
+        "Benefit",
+        "This Loan Is Given To Help Farmers To Store Produce On Their Own To Avoid Distress Sale"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 28,
+      "section": "Schemes > Central Schemes > Short term and medium term loans",
+      "source": [
+        "Scheme",
+        "Kisan Credit Card Scheme (Kccs)"
+      ],
+      "target": [
+        "Eligibility",
+        "All Agriculture Clients Having Good Track Record For The Last Two Years"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 28,
+      "section": "Schemes > Central Schemes > Short term and medium term loans",
+      "source": [
+        "Scheme",
+        "Kisan Credit Card Scheme (Kccs)"
+      ],
+      "target": [
+        "Benefit",
+        "This Card Provides Running Account Facilities To Farmers To Meet Their Production Credit And Contingency Needs"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Organization",
+        "Banks"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Benefit",
+        "Crop Production"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Benefit",
+        "Income Generation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Land Development"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Minor Irrigation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Farm Mechanization"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Plantation"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Horticulture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Dairying"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Poultry"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Sericulture"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Dry Land Development"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "RELATED_TO",
+      "source_chunk": 29,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Agricultural Term Loan"
+      ],
+      "target": [
+        "Crop",
+        "Waste Land Development"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "IMPLEMENTED_BY",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Organization",
+        "Central Government"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Farmers"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Individual"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Family"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Community"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Farmer",
+        "Women"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "APPLIES_TO",
+      "source_chunk": 30,
+      "section": "Schemes > Central Schemes > Long term loan",
+      "source": [
+        "Scheme",
+        "Integrated Cereal Development Programme (Icdp)-Rice"
+      ],
+      "target": [
+        "Official",
+        "District Agriculture Officer"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "PROVIDES",
+      "source_chunk": 32,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Scheme",
+        "Minimum Support Price Scheme"
+      ],
+      "target": [
+        "Crop",
+        "Paddy"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 32,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Crop",
+        "Paddy"
+      ],
+      "target": [
+        "Crop",
+        "Common"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "HAS_ELIGIBILITY",
+      "source_chunk": 32,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Crop",
+        "Paddy"
+      ],
+      "target": [
+        "Crop",
+        "Grade 'A'"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 32,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Crop",
+        "Paddy"
+      ],
+      "target": [
+        "Benefit",
+        "1000"
+      ],
+      "key": 0
+    },
+    {
+      "relationship": "BENEFITS",
+      "source_chunk": 32,
+      "section": "Schemes > Central Schemes > 4. Minimum support price scheme",
+      "source": [
+        "Crop",
+        "Paddy"
+      ],
+      "target": [
+        "Benefit",
+        "1030"
+      ],
+      "key": 0
+    }
+  ]
+}

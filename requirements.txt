@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-experimental
+openai
+faiss-cpu
+networkx
+beautifulsoup4
+requests
+python-dotenv
+pypdf
